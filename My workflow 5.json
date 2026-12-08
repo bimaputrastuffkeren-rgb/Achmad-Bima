@@ -1,0 +1,61 @@
+{
+  "name": "My workflow 5",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "bcd5f603-4d5b-4597-b4c2-334f50110977",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "resource": "all",
+        "limit": 10,
+        "additionalFields": {
+          "keyword": "Automation"
+        }
+      },
+      "type": "n8n-nodes-base.hackerNews",
+      "typeVersion": 1,
+      "position": [
+        224,
+        0
+      ],
+      "id": "af785042-8adf-4e5f-bb10-d96852842d9c",
+      "name": "Get many items",
+      "notesInFlow": true,
+      "notes": "Mengambil 10 artikel terbaru"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Get many items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "014c9423-8513-433c-ada8-10d3f2d88a61",
+  "meta": {
+    "instanceId": "f0fb481aed17db353540e4ee72e8b0b797f10f3e0e0294751ddc3b4cde40efae"
+  },
+  "nodeGroups": [],
+  "id": "JWEqebffcWUM6hrH",
+  "tags": []
+}
